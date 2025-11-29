@@ -1,0 +1,12 @@
+
+# 基础依赖
+openai>=1.0.0
+python-dotenv>=1.0.0
+
+# 用于模板参数化优化法
+langchain>=0.0.300
+
+# 用于梯度优化提示词法
+torch>=2.0.0
+transformers>=4.30.0
+autoprompt>=0.1.0
